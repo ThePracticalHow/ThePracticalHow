@@ -8,7 +8,7 @@ My public work is the narrow surface: static sites, source-bound summaries, corr
 
 - [Nine Names LLC](https://www.ninenames.com): biomedical methods audit and public-safe research handoff.
 - [ninenames.com source](https://github.com/ThePracticalHow/ninenames.com): static website source, generated pages, issue routing, and correction/audit lane.
-- [Audit Us](https://ninenames-com.pages.dev/audit/): what the public repo proves, what it does not prove, and where sensitive reports should go.
+- [Audit Us](https://www.ninenames.com/audit/): what the public repo proves, what it does not prove, and where sensitive reports should go.
 
 ## What Public GitHub Proves
 
