@@ -6,7 +6,7 @@ My public work is the narrow surface: static sites, source-bound summaries, corr
 
 ## Current Public Surface
 
-- [Nine Names LLC](https://ninenames-com.pages.dev): biomedical methods audit and public-safe research handoff.
+- [Nine Names LLC](https://www.ninenames.com): biomedical methods audit and public-safe research handoff.
 - [ninenames.com source](https://github.com/ThePracticalHow/ninenames.com): static website source, generated pages, issue routing, and correction/audit lane.
 - [Audit Us](https://ninenames-com.pages.dev/audit/): what the public repo proves, what it does not prove, and where sensitive reports should go.
 
@@ -24,4 +24,4 @@ My public work is the narrow surface: static sites, source-bound summaries, corr
 - Controlled source tables.
 - Credentials or confidential correspondence.
 
-The primary `ninenames.com` domain is still being routed. Until it serves the same static site as the preview, the working public site is `https://ninenames-com.pages.dev`.
+`https://www.ninenames.com` serves the static site. The bare apex `https://ninenames.com` is still being routed, so the fallback preview remains `https://ninenames-com.pages.dev`.
